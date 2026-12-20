@@ -1,0 +1,139 @@
+{
+  "project": "מד הלב שלי",
+  "brand": "MK UNIVERSE",
+  "audio_format": "M4A (AAC)",
+  "intro": "audio/intro.m4a",
+  "cards": [
+    {
+      "number": 1,
+      "emotion": "שמחה",
+      "file": "audio/cards/01-simcha.m4a"
+    },
+    {
+      "number": 2,
+      "emotion": "אהבה",
+      "file": "audio/cards/02-ahava.m4a"
+    },
+    {
+      "number": 3,
+      "emotion": "עצב",
+      "file": "audio/cards/03-etzev.m4a"
+    },
+    {
+      "number": 4,
+      "emotion": "כעס",
+      "file": "audio/cards/04-kaas.m4a"
+    },
+    {
+      "number": 5,
+      "emotion": "בלבול",
+      "file": "audio/cards/05-bilbul.m4a"
+    },
+    {
+      "number": 6,
+      "emotion": "בדידות",
+      "file": "audio/cards/06-bedidut.m4a"
+    },
+    {
+      "number": 7,
+      "emotion": "התרגשות",
+      "file": "audio/cards/07-hitregshut.m4a"
+    },
+    {
+      "number": 8,
+      "emotion": "רוגע",
+      "file": "audio/cards/08-roga.m4a"
+    },
+    {
+      "number": 9,
+      "emotion": "גאווה",
+      "file": "audio/cards/09-gaava.m4a"
+    },
+    {
+      "number": 10,
+      "emotion": "תקווה",
+      "file": "audio/cards/10-tikva.m4a"
+    },
+    {
+      "number": 11,
+      "emotion": "פחד",
+      "file": "audio/cards/11-pahad.m4a"
+    },
+    {
+      "number": 12,
+      "emotion": "אכזבה",
+      "file": "audio/cards/12-achzava.m4a"
+    },
+    {
+      "number": 13,
+      "emotion": "תסכול",
+      "file": "audio/cards/13-tiskul.m4a"
+    },
+    {
+      "number": 14,
+      "emotion": "דאגה",
+      "file": "audio/cards/14-deaga.m4a"
+    },
+    {
+      "number": 15,
+      "emotion": "קנאה",
+      "file": "audio/cards/15-kinah.m4a"
+    },
+    {
+      "number": 16,
+      "emotion": "ביישנות",
+      "file": "audio/cards/16-bayshanut.m4a"
+    },
+    {
+      "number": 17,
+      "emotion": "מבוכה",
+      "file": "audio/cards/17-mevuha.m4a"
+    },
+    {
+      "number": 18,
+      "emotion": "הפתעה",
+      "file": "audio/cards/18-haftaa.m4a"
+    },
+    {
+      "number": 19,
+      "emotion": "געגוע",
+      "file": "audio/cards/19-gaagua.m4a"
+    },
+    {
+      "number": 20,
+      "emotion": "אשמה",
+      "file": "audio/cards/20-ashma.m4a"
+    },
+    {
+      "number": 21,
+      "emotion": "עייפות",
+      "file": "audio/cards/21-ayefut.m4a"
+    },
+    {
+      "number": 22,
+      "emotion": "סקרנות",
+      "file": "audio/cards/22-sakranut.m4a"
+    },
+    {
+      "number": 23,
+      "emotion": "הקלה",
+      "file": "audio/cards/23-hakala.m4a"
+    },
+    {
+      "number": 24,
+      "emotion": "הערכה",
+      "file": "audio/cards/24-haaracha.m4a"
+    },
+    {
+      "number": 25,
+      "emotion": "רצון להסתתר",
+      "file": "audio/cards/25-rotze-lehistater.m4a"
+    }
+  ],
+  "notes": [
+    "25 individual card narrations plus one opening narration.",
+    "The card-back narration was intentionally excluded.",
+    "Keep the text on screen; adult reads all remaining instructions and activity content.",
+    "Audio should be started by the user when a card is revealed and provide a replay control."
+  ]
+}
